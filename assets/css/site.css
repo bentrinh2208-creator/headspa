@@ -440,3 +440,38 @@ h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); line-height: 
   .promise-lg li { grid-template-columns: 80px minmax(0, 1fr); }
   .promise-lg span { font-size: 38px; }
 }
+
+/* Guides (articles) */
+.article { background: var(--cream); padding-block: clamp(32px, 5vw, 72px); }
+.article-wrap { max-width: 780px; }
+.article-crumbs { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+.article-crumbs a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.article-h1 { font-family: var(--serif); font-size: clamp(36px, 5vw, 56px); line-height: 1.08; margin: 10px 0 14px; color: var(--ink); }
+.article-meta { font-size: 13px; color: var(--muted); margin-bottom: 26px; }
+.article-hero img, .article-figure img { width: 100%; height: auto; max-height: 560px; object-fit: cover; border-radius: 2px; }
+.article-hero { margin: 0 0 30px; }
+.article-figure { margin: 28px 0; }
+.article-body { font-size: 17px; line-height: 1.75; color: var(--body); }
+.article-body p, .article-body ul, .article-body ol { margin: 0 0 18px; }
+.article-body h2 { font-family: var(--serif); font-size: clamp(28px, 3.2vw, 38px); line-height: 1.15; color: var(--ink); margin: 40px 0 14px; }
+.article-body ul { list-style: disc; padding-left: 22px; }
+.article-body ol { list-style: decimal; padding-left: 24px; }
+.article-body li { margin-bottom: 8px; }
+.article-body a { text-decoration: underline; text-underline-offset: 3px; }
+.article-body strong { color: var(--ink); font-weight: 500; }
+.article-table { overflow-x: auto; margin: 0 0 22px; }
+.article-table table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.article-table th, .article-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.article-table th { color: var(--ink); font-weight: 500; background: var(--nude); }
+.article-review { margin: 28px 0; padding: 22px 24px; background: var(--card); border-left: 2px solid var(--accent); }
+.article-review blockquote { margin: 8px 0; font-family: var(--serif); font-size: 22px; line-height: 1.35; color: var(--ink); }
+.article-review figcaption { font-size: 13px; color: var(--muted); }
+.article-faq { border-top: 1px solid var(--line); padding: 14px 0; }
+.article-faq summary { cursor: pointer; font-weight: 500; color: var(--ink); }
+.article-faq p { margin: 10px 0 0; }
+.article-cta { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+.guides-list { display: grid; gap: 22px; margin-top: 28px; }
+.guides-list a { display: block; padding: 22px 24px; background: var(--card); border: 1px solid var(--line); color: var(--ink); }
+.guides-list a:hover { border-color: var(--accent); }
+.guides-list h2 { font-family: var(--serif); font-size: 28px; margin-bottom: 6px; }
+.guides-list p { color: var(--body); font-size: 15px; }
