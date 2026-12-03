@@ -214,11 +214,11 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
-    var name = kind(a.getAttribute('href'));
+    var name = a.getAttribute('data-track') || kind(a.getAttribute('href'));
     if (!name) return;
     var label = (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 60);
     if (typeof window.gtag === 'function') window.gtag('event', name, { link_url: a.href, link_text: label, transport_type: 'beacon' });
-    var META = { membership_click: 'Subscribe', book_click: 'Lead', call_click: 'Contact', message_click: 'Contact', gift_card_click: 'InitiateCheckout' };
+    var META = { membership_click: 'Subscribe', book_click: 'Lead', call_click: 'Contact', message_click: 'Contact', gift_card_click: 'InitiateCheckout', no_time_message: 'Contact' };
     if (typeof window.fbq === 'function' && META[name]) window.fbq('track', META[name], { content_name: label });
     if (typeof window.gtag === 'function' && CONVERSION_LABELS[name]) {
       window.gtag('event', 'conversion', { send_to: ADS_ID + '/' + CONVERSION_LABELS[name], transport_type: 'beacon' });

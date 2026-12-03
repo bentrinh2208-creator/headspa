@@ -511,3 +511,13 @@ h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); line-height: 
   .article-review blockquote { font-size: 21px; }
   .article-cta .btn-row .btn { flex: 1 1 100%; }
 }
+
+/* "Can't find a time?" fallback under Book buttons (3 Dec 2026) */
+.no-time { margin: 10px 0 0; font-size: 14px; line-height: 1.5; color: var(--body); }
+.no-time a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.no-time a:hover { color: var(--accent); }
+.hero-ctas + .no-time { margin-top: -2px; }
+@media (max-width: 640px) {
+  .hero-copy > .no-time { order: 4; margin-top: -6px; font-size: 13.5px; }
+  .no-time a { padding-block: 6px; }
+}
