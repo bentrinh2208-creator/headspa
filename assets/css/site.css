@@ -485,3 +485,7 @@ h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); line-height: 
 .journal-card h2 a { color: var(--ink); }
 .journal-card p { font-size: 15px; color: var(--body); }
 .journal-more { display: inline-block; margin-top: 10px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 1101px) and (max-width: 1320px) {
+  .nav { gap: 16px; font-size: 12px; letter-spacing: 0.1em; }
+  .header-actions .btn-sm { padding: 0 14px; }
+}
