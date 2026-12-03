@@ -475,3 +475,13 @@ h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); line-height: 
 .guides-list a:hover { border-color: var(--accent); }
 .guides-list h2 { font-family: var(--serif); font-size: 28px; margin-bottom: 6px; }
 .guides-list p { color: var(--body); font-size: 15px; }
+.journal-wrap { max-width: 1200px; }
+.journal-intro { font-size: 17px; color: var(--body); max-width: 620px; margin-bottom: 34px; }
+.journal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 36px 28px; }
+.journal-card .journal-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
+.journal-meta { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 14px 0 8px; }
+.journal-meta span { color: var(--accent); }
+.journal-card h2 { font-family: var(--serif); font-size: 27px; line-height: 1.2; margin-bottom: 8px; }
+.journal-card h2 a { color: var(--ink); }
+.journal-card p { font-size: 15px; color: var(--body); }
+.journal-more { display: inline-block; margin-top: 10px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px; }
