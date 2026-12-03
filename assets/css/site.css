@@ -489,3 +489,25 @@ h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); line-height: 
   .nav { gap: 16px; font-size: 12px; letter-spacing: 0.1em; }
   .header-actions .btn-sm { padding: 0 14px; }
 }
+.article-toc { margin: 8px 0 26px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); }
+.article-toc .eyebrow { margin-bottom: 8px; }
+.article-toc ol { list-style: decimal; padding-left: 20px; margin: 0; font-size: 15px; line-height: 1.5; }
+.article-toc li { margin-bottom: 6px; }
+.article-faq summary { display: flex; justify-content: space-between; gap: 12px; list-style: none; padding: 4px 0; min-height: 44px; align-items: center; }
+.article-faq summary::-webkit-details-marker { display: none; }
+.article-faq summary::after { content: "+"; font-size: 22px; color: var(--accent); flex-shrink: 0; }
+.article-faq[open] summary::after { content: "–"; }
+.article-body h2 { scroll-margin-top: 120px; }
+@media (max-width: 640px) {
+  .article-body { font-size: 17px; line-height: 1.7; }
+  .article-body h2 { font-size: 30px; margin-top: 34px; }
+  .article-hero img { max-height: 420px; }
+  .article-table table, .article-table tbody, .article-table tr, .article-table td { display: block; width: 100%; }
+  .article-table thead { display: none; }
+  .article-table tr { border: 1px solid var(--line); background: var(--card); padding: 10px 14px; margin-bottom: 12px; }
+  .article-table td { border: 0; padding: 4px 0; display: flex; gap: 12px; }
+  .article-table td::before { content: attr(data-label); flex: 0 0 38%; color: var(--muted); font-size: 13px; letter-spacing: 0.04em; }
+  .article-table td:first-child { font-weight: 500; color: var(--ink); }
+  .article-review blockquote { font-size: 21px; }
+  .article-cta .btn-row .btn { flex: 1 1 100%; }
+}
