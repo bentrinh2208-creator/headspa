@@ -198,16 +198,18 @@
 })();
 
 /* Click tracking for GA4 (G-C8R5T9P1HW) and Google Ads (AW-18352468442).
-   Paste conversion labels from Google Ads into CONVERSION_LABELS to count them as conversions. */
+   Paste conversion labels from Google Ads into CONVERSION_LABELS to count them as conversions.
+   social_click (Facebook/Instagram profile links) goes to GA4 only: it is not a lead. */
 (function () {
   var ADS_ID = 'AW-18352468442';
-  var CONVERSION_LABELS = { book_click: 'KK-XCMi3trIdENrjka9E', call_click: '', gift_card_click: 'GOoUCO2Y-bUdENrjka9E', message_click: '' };
+  var CONVERSION_LABELS = { book_click: 'KK-XCMi3trIdENrjka9E', call_click: '', gift_card_click: 'GOoUCO2Y-bUdENrjka9E', message_click: '', membership_click: '' };
   function kind(href) {
     if (href.indexOf('book.squareup.com') > -1) return 'book_click';
     if (href.indexOf('app.squareup.com/gift') > -1) return 'gift_card_click';
     if (href.indexOf('square.link/u/6EcARsxp') > -1) return 'membership_click';
     if (href.indexOf('tel:') === 0) return 'call_click';
-    if (href.indexOf('facebook.com') > -1 || href.indexOf('m.me') > -1 || href.indexOf('instagram.com') > -1) return 'message_click';
+    if (href.indexOf('m.me/') > -1) return 'message_click';
+    if (href.indexOf('facebook.com') > -1 || href.indexOf('instagram.com') > -1) return 'social_click';
     if (href.indexOf('google.com/maps') > -1 || href.indexOf('maps.google.com') > -1) return 'directions_click';
     return null;
   }
