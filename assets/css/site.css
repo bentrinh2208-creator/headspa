@@ -521,3 +521,18 @@ h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); line-height: 
   .hero-copy > .no-time { order: 4; margin-top: -6px; font-size: 13.5px; }
   .no-time a { padding-block: 6px; }
 }
+
+/* Christmas for two (Dec 2026) */
+.xmas2-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.xmas2-img { width: 100%; height: clamp(300px, 34vw, 520px); object-fit: cover; border-radius: 2px; }
+.xmas2-copy { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.xmas2-copy h2 { margin: 0; }
+.xmas2-prices { margin: 4px 0; display: grid; gap: 10px; width: 100%; max-width: 520px; }
+.xmas2-prices div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line-2); }
+.xmas2-prices dt { font-family: var(--serif); font-size: clamp(22px, 2vw, 28px); color: var(--ink); }
+.xmas2-prices dd { margin: 0; text-align: right; color: var(--body); }
+.xmas2-now { font-size: 22px; font-weight: 500; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+.xmas2-prices s { margin-left: 6px; color: var(--muted); }
+.xmas2-save { display: block; font-size: 13px; color: var(--accent); letter-spacing: 0.04em; }
+.xmas2-how { font-size: 14px; color: var(--muted); max-width: 520px; margin: 0; }
+@media (max-width: 860px) { .xmas2-grid { grid-template-columns: 1fr; } .xmas2-img { height: 260px; } }
